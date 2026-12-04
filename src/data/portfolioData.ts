@@ -78,8 +78,131 @@ export const PERSONAL_INFO = {
 
 export const PROJECTS: Project[] = [
   {
-    id: "interconnect",
+    id: "weather-app",
     number: "01",
+    title: "WeatherApp — Live Forecast",
+    category: "Frontend",
+    badge: "Live API Application",
+    tagline: "Responsive weather dashboard delivering real-time conditions and 5-day forecasts.",
+    shortDescription:
+      "A clean frontend weather interface providing real-time conditions, humidity, wind speeds, and 5-day daily forecasts via live REST API integration.",
+    image: "/images/weather-app.jpg",
+    techStack: ["JavaScript (ES6+)", "HTML5", "CSS3", "Axios", "SheCodes Weather API"],
+    featured: false,
+    githubUrl: "https://github.com/MahletEmu",
+    liveUrl: "https://my-weather-app-first.netlify.app/",
+    certificateId: "cert-weather",
+    caseStudy: {
+      overview:
+        "A focused frontend engineering project demonstrating asynchronous HTTP communication, real-time DOM manipulation, and dynamic weather data parsing.",
+      problem:
+        "Users need fast, readable, and responsive local weather forecasts without heavy interface overhead or latency.",
+      solution:
+        "Built a lightweight vanilla JavaScript application utilizing Axios for asynchronous REST requests, dynamic DOM updates, and custom timestamp formatting.",
+      coreFeatures: [
+        "Dynamic city search with default initialization to Addis Ababa",
+        "Real-time metric temperature, humidity percentage, and wind speed calculations",
+        "5-day forecast cards rendered dynamically with minimum and maximum temperatures",
+        "Custom date and day-of-week formatting based on Unix epoch timestamps",
+        "Mobile-first responsive layout with clean SVG condition icons"
+      ],
+      technicalArchitecture: [
+        "Modular JavaScript functions separating API retrieval, data mapping, and DOM rendering",
+        "Asynchronous Axios promise chains with error handling for non-existent city queries"
+      ],
+      keyDecisions: [
+        "Eliminated heavy external UI frameworks in favor of clean semantic HTML and modular CSS",
+        "Calculated local client time dynamically using server timestamp offsets"
+      ],
+      outcomes:
+        "Demonstrated strong fundamentals in core JavaScript, asynchronous data fetching, and clean responsive CSS styling."
+    }
+  },
+  {
+    id: "world-clock",
+    number: "02",
+    title: "World Clock — Timezone Interface",
+    category: "Frontend",
+    badge: "Timezone Engine",
+    tagline: "Live-ticking multi-city world clock with dynamic timezone lookup.",
+    shortDescription:
+      "An interactive world clock web application delivering real-time seconds-accurate clocks across global metropolitan timezones with automatic user timezone detection.",
+    image: "/images/world-clock.png",
+    techStack: ["JavaScript", "HTML5", "CSS3", "Moment.js", "Moment Timezone"],
+    featured: false,
+    githubUrl: "https://github.com/MahletEmu",
+    liveUrl: "https://my-first-world-clock-pro.netlify.app/",
+    certificateId: "cert-world-clock",
+    caseStudy: {
+      overview:
+        "A practical frontend application solving the challenge of cross-border timezone coordination through an intuitive live interface.",
+      problem:
+        "Managing meetings and remote work across continents requires instantaneous visual comparison of global time differences without manual calculations.",
+      solution:
+        "Engineered a dynamic world clock application leveraging Moment.js and Moment Timezone, running on an accurate 1-second interval update cycle.",
+      coreFeatures: [
+        "Continuous 1-second interval clock updates displaying hours, minutes, and seconds",
+        "Primary cards for Addis Ababa (Africa/Addis_Ababa) and Sydney (Australia/Sydney)",
+        "Dynamic city selection dropdown allowing instant conversion to international capitals",
+        "Automatic browser timezone detection utilizing moment.tz.guess()",
+        "Formatted calendar date presentation with localized ordinals (e.g. October 29th 2026)"
+      ],
+      technicalArchitecture: [
+        "Timezone parsing engine powered by Moment Timezone library",
+        "Lightweight setInterval loop bound to selective DOM node mutations"
+      ],
+      keyDecisions: [
+        "Separated timezone calculation logic from DOM rendering to prevent layout thrashing",
+        "Included a quick 'All cities' reset link to restore default multi-clock views"
+      ],
+      outcomes:
+        "Delivered a precise, zero-latency timezone dashboard showcasing proficiency in time parsing and DOM state synchronization."
+    }
+  },
+  {
+    id: "poem-generator",
+    number: "03",
+    title: "Poem Generator — Creative AI Interface",
+    category: "Frontend",
+    badge: "Generative UI",
+    tagline: "Interactive creative web application streaming short Ethiopian poetry.",
+    shortDescription:
+      "A creative web application integrating generative AI APIs to produce thematic 4-line Ethiopian poems with real-time typewriter visual effects.",
+    image: "/images/poem-generator.png",
+    techStack: ["JavaScript", "HTML5", "CSS3", "Axios", "SheCodes AI API", "TypewriterJS"],
+    featured: false,
+    githubUrl: "https://github.com/MahletEmu",
+    liveUrl: "https://ethiopian-poem-generator.netlify.app/",
+    certificateId: "cert-poem-generator",
+    caseStudy: {
+      overview:
+        "An exploration of creative frontend interaction design, combining conversational AI endpoints with animated text presentation.",
+      problem:
+        "Generative AI responses often feel static and disjointed when loaded as abrupt blocks of text.",
+      solution:
+        "Created an interactive poetry generation interface with prompt injection controls, loading states, and a smooth typewriter animation streaming the generated lines.",
+      coreFeatures: [
+        "Custom topic input with responsive form submission handling",
+        "Contextual prompt engineering instructing the AI model to craft 4-line Ethiopian poems",
+        "Asynchronous Axios API integration with active loading indicator",
+        "TypewriterJS integration delivering character-by-character live streaming effect",
+        "Clean typography and focused minimal aesthetic"
+      ],
+      technicalArchitecture: [
+        "Prompt-engineered AI endpoint communication over HTTPS",
+        "TypewriterJS initialization on dynamic response callback"
+      ],
+      keyDecisions: [
+        "Enforced strict prompt constraints (4 lines, signed footer) to ensure consistent poetic brevity",
+        "Implemented animated loading feedback to preserve engagement during API response latency"
+      ],
+      outcomes:
+        "Successfully combined generative AI APIs with engaging visual typography, demonstrating creativity and frontend polish."
+    }
+  },
+  {
+    id: "interconnect",
+    number: "04",
     title: "InterConnect",
     category: "Full Stack",
     badge: "Featured Internship Platform",
@@ -121,7 +244,7 @@ export const PROJECTS: Project[] = [
   },
   {
     id: "cognita",
-    number: "02",
+    number: "05",
     title: "Cognita — AI Study Assistant",
     category: "Full Stack",
     badge: "AI Workflow Engine",
@@ -163,7 +286,7 @@ export const PROJECTS: Project[] = [
   },
   {
     id: "house-rental",
-    number: "03",
+    number: "06",
     title: "Everlight Homes — Rental Marketplace",
     category: "Full Stack",
     badge: "Property Marketplace",
@@ -201,129 +324,6 @@ export const PROJECTS: Project[] = [
       ],
       outcomes:
         "Engineered a production-ready rental marketplace architecture emphasizing data integrity, unit testing, and localized user experience."
-    }
-  },
-  {
-    id: "weather-app",
-    number: "04",
-    title: "WeatherApp — Live Forecast",
-    category: "Frontend",
-    badge: "Live API Application",
-    tagline: "Responsive weather dashboard delivering real-time conditions and 5-day forecasts.",
-    shortDescription:
-      "A clean frontend weather interface providing real-time conditions, humidity, wind speeds, and 5-day daily forecasts via live REST API integration.",
-    image: "/images/weather-app.jpg",
-    techStack: ["JavaScript (ES6+)", "HTML5", "CSS3", "Axios", "SheCodes Weather API"],
-    featured: false,
-    githubUrl: "https://github.com/MahletEmu",
-    liveUrl: "https://my-weather-app-first.netlify.app/",
-    certificateId: "cert-weather",
-    caseStudy: {
-      overview:
-        "A focused frontend engineering project demonstrating asynchronous HTTP communication, real-time DOM manipulation, and dynamic weather data parsing.",
-      problem:
-        "Users need fast, readable, and responsive local weather forecasts without heavy interface overhead or latency.",
-      solution:
-        "Built a lightweight vanilla JavaScript application utilizing Axios for asynchronous REST requests, dynamic DOM updates, and custom timestamp formatting.",
-      coreFeatures: [
-        "Dynamic city search with default initialization to Addis Ababa",
-        "Real-time metric temperature, humidity percentage, and wind speed calculations",
-        "5-day forecast cards rendered dynamically with minimum and maximum temperatures",
-        "Custom date and day-of-week formatting based on Unix epoch timestamps",
-        "Mobile-first responsive layout with clean SVG condition icons"
-      ],
-      technicalArchitecture: [
-        "Modular JavaScript functions separating API retrieval, data mapping, and DOM rendering",
-        "Asynchronous Axios promise chains with error handling for non-existent city queries"
-      ],
-      keyDecisions: [
-        "Eliminated heavy external UI frameworks in favor of clean semantic HTML and modular CSS",
-        "Calculated local client time dynamically using server timestamp offsets"
-      ],
-      outcomes:
-        "Demonstrated strong fundamentals in core JavaScript, asynchronous data fetching, and clean responsive CSS styling."
-    }
-  },
-  {
-    id: "world-clock",
-    number: "05",
-    title: "World Clock — Timezone Interface",
-    category: "Frontend",
-    badge: "Timezone Engine",
-    tagline: "Live-ticking multi-city world clock with dynamic timezone lookup.",
-    shortDescription:
-      "An interactive world clock web application delivering real-time seconds-accurate clocks across global metropolitan timezones with automatic user timezone detection.",
-    image: "/images/world-clock.png",
-    techStack: ["JavaScript", "HTML5", "CSS3", "Moment.js", "Moment Timezone"],
-    featured: false,
-    githubUrl: "https://github.com/MahletEmu",
-    liveUrl: "https://my-first-world-clock-pro.netlify.app/",
-    certificateId: "cert-world-clock",
-    caseStudy: {
-      overview:
-        "A practical frontend application solving the challenge of cross-border timezone coordination through an intuitive live interface.",
-      problem:
-        "Managing meetings and remote work across continents requires instantaneous visual comparison of global time differences without manual calculations.",
-      solution:
-        "Engineered a dynamic world clock application leveraging Moment.js and Moment Timezone, running on an accurate 1-second interval update cycle.",
-      coreFeatures: [
-        "Continuous 1-second interval clock updates displaying hours, minutes, and seconds",
-        "Primary cards for Addis Ababa (Africa/Addis_Ababa) and Sydney (Australia/Sydney)",
-        "Dynamic city selection dropdown allowing instant conversion to international capitals",
-        "Automatic browser timezone detection utilizing moment.tz.guess()",
-        "Formatted calendar date presentation with localized ordinals (e.g. October 29th 2026)"
-      ],
-      technicalArchitecture: [
-        "Timezone parsing engine powered by Moment Timezone library",
-        "Lightweight setInterval loop bound to selective DOM node mutations"
-      ],
-      keyDecisions: [
-        "Separated timezone calculation logic from DOM rendering to prevent layout thrashing",
-        "Included a quick 'All cities' reset link to restore default multi-clock views"
-      ],
-      outcomes:
-        "Delivered a precise, zero-latency timezone dashboard showcasing proficiency in time parsing and DOM state synchronization."
-    }
-  },
-  {
-    id: "poem-generator",
-    number: "06",
-    title: "Poem Generator — Creative AI Interface",
-    category: "Frontend",
-    badge: "Generative UI",
-    tagline: "Interactive creative web application streaming short Ethiopian poetry.",
-    shortDescription:
-      "A creative web application integrating generative AI APIs to produce thematic 4-line Ethiopian poems with real-time typewriter visual effects.",
-    image: "/images/poem-generator.png",
-    techStack: ["JavaScript", "HTML5", "CSS3", "Axios", "SheCodes AI API", "TypewriterJS"],
-    featured: false,
-    githubUrl: "https://github.com/MahletEmu",
-    liveUrl: "https://ethiopian-poem-generator.netlify.app/",
-    certificateId: "cert-poem-generator",
-    caseStudy: {
-      overview:
-        "An exploration of creative frontend interaction design, combining conversational AI endpoints with animated text presentation.",
-      problem:
-        "Generative AI responses often feel static and disjointed when loaded as abrupt blocks of text.",
-      solution:
-        "Created an interactive poetry generation interface with prompt injection controls, loading states, and a smooth typewriter animation streaming the generated lines.",
-      coreFeatures: [
-        "Custom topic input with responsive form submission handling",
-        "Contextual prompt engineering instructing the AI model to craft 4-line Ethiopian poems",
-        "Asynchronous Axios API integration with active loading indicator",
-        "TypewriterJS integration delivering character-by-character live streaming effect",
-        "Clean typography and focused minimal aesthetic"
-      ],
-      technicalArchitecture: [
-        "Prompt-engineered AI endpoint communication over HTTPS",
-        "TypewriterJS initialization on dynamic response callback"
-      ],
-      keyDecisions: [
-        "Enforced strict prompt constraints (4 lines, signed footer) to ensure consistent poetic brevity",
-        "Implemented animated loading feedback to preserve engagement during API response latency"
-      ],
-      outcomes:
-        "Successfully combined generative AI APIs with engaging visual typography, demonstrating creativity and frontend polish."
     }
   }
 ];

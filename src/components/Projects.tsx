@@ -7,7 +7,7 @@ import { PROJECTS, Project } from "@/data/portfolioData";
 import ProjectModal from "./ProjectModal";
 
 export default function Projects() {
-  const [activeFilter, setActiveFilter] = useState<"All" | "Full Stack" | "Frontend">("All");
+  const [activeFilter, setActiveFilter] = useState<"All" | "Frontend" | "Full Stack">("All");
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
   const [highlightedId, setHighlightedId] = useState<string | null>(null);
 
@@ -62,7 +62,7 @@ export default function Projects() {
 
           {/* Clean Category Filters */}
           <div className="flex flex-wrap items-center justify-center gap-1.5 sm:gap-2 p-1 sm:p-1.5 bg-surface-card/80 backdrop-blur-md rounded-2xl border border-surface-border max-w-full">
-            {(["All", "Full Stack", "Frontend"] as const).map((filter) => (
+            {(["All", "Frontend", "Full Stack"] as const).map((filter) => (
               <button
                 key={filter}
                 onClick={() => setActiveFilter(filter)}
