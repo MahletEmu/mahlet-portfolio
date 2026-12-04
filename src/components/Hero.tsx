@@ -32,7 +32,7 @@ export default function Hero() {
             {/* Tag / Eyebrow */}
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-purple/10 border border-brand-purple/25 text-xs font-semibold text-brand-purple tracking-widest uppercase">
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-              <span>I&apos;M A SOFTWARE DEVELOPER</span>
+              <span>I&apos;M A FULL-STACK DEVELOPER</span>
             </div>
 
             {/* Headline matching CodeCraft */}
