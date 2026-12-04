@@ -41,17 +41,6 @@ export default function Skills() {
           </svg>
         );
 
-      case "ts":
-        return (
-          <svg className="w-5 h-5 sm:w-7 sm:h-7 rounded" viewBox="0 0 24 24" fill="none">
-            <rect width="24" height="24" rx="4" fill="#3178C6" />
-            <path
-              d="M5.5 10.2H12.5V12H9.9V18.5H8.1V12H5.5V10.2ZM13.8 17.1C14.3 17.6 15.1 18 16.1 18C17.5 18 18.4 17.2 18.4 15.9C18.4 14.6 17.6 14.1 16.4 13.6L16 13.4C15.2 13.1 14.8 12.8 14.8 12.2C14.8 11.7 15.2 11.3 15.9 11.3C16.5 11.3 17 11.6 17.4 12.1L18.4 11.2C17.7 10.3 16.9 9.9 15.9 9.9C14.5 9.9 13.4 10.8 13.4 12.2C13.4 13.4 14.2 14.1 15.4 14.6L15.8 14.8C16.6 15.1 17 15.5 17 16.1C17 16.7 16.5 17.1 15.8 17.1C15.1 17.1 14.6 16.7 14.2 16.1L13.8 17.1Z"
-              fill="#FFFFFF"
-            />
-          </svg>
-        );
-
       case "react":
         return (
           <svg className="w-5 h-5 sm:w-7 sm:h-7" viewBox="-11.5 -10.23174 23 20.46348" fill="none">
@@ -60,23 +49,6 @@ export default function Skills() {
               <ellipse rx="11" ry="4.2" />
               <ellipse rx="11" ry="4.2" transform="rotate(60)" />
               <ellipse rx="11" ry="4.2" transform="rotate(120)" />
-            </g>
-          </svg>
-        );
-
-      case "next":
-        return (
-          <svg className="w-5 h-5 sm:w-7 sm:h-7" viewBox="0 0 180 180" fill="none">
-            <mask id="mask-next-logo" mask-type="alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="180" height="180">
-              <circle cx="90" cy="90" r="90" fill="black" />
-            </mask>
-            <g mask="url(#mask-next-logo)">
-              <circle cx="90" cy="90" r="90" fill="black" />
-              <path
-                d="M149.508 157.438L69.102 54.3H54V125.7H66.6V70.218L139.752 164.718C143.208 162.528 146.466 160.104 149.508 157.438Z"
-                fill="white"
-              />
-              <rect x="114" y="54" width="12.6" height="71.7" fill="white" />
             </g>
           </svg>
         );
@@ -125,8 +97,8 @@ export default function Skills() {
           </p>
         </div>
 
-        {/* Clean 8-Card Grid: 2 columns on mobile (equal 4 lines/rows of 2) and 4 columns on desktop (2 rows of 4) */}
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-4 lg:gap-6 w-full">
+        {/* Clean 6-Card Grid: 2 columns on mobile (3 balanced rows) and 3 columns on desktop (2 balanced rows) */}
+        <div className="grid grid-cols-2 lg:grid-cols-3 gap-2.5 sm:gap-4 lg:gap-6 w-full">
           {TECH_SKILLS.map((skill) => (
             <div
               key={skill.name}

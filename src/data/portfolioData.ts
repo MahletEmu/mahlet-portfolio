@@ -45,7 +45,7 @@ export const PERSONAL_INFO = {
     "Passionate about building practical websites, learning modern web tools, and turning creative ideas into useful applications.",
   aboutHeading: "Curious developer. Learning and building through code.",
   aboutStory: [
-    "I'm a fourth-year Software Engineering student at Bahir Dar University in Ethiopia. I enjoy building clean, responsive, and easy-to-use web applications using tools like React, Next.js, and JavaScript.",
+    "I'm a fourth-year Software Engineering student at Bahir Dar University in Ethiopia. I enjoy building clean, responsive, and easy-to-use web applications using tools like React and JavaScript.",
     "I love learning by doing—turning ideas into working websites, exploring new technologies, and continuously improving my coding skills with every project I create."
   ],
   education: {
@@ -359,25 +359,11 @@ export const TECH_SKILLS: TechSkill[] = [
     borderColor: "border-amber-500/30"
   },
   {
-    name: "TypeScript",
-    category: "Type-Safe Development",
-    icon: "ts",
-    bgColor: "bg-blue-600/15",
-    borderColor: "border-blue-500/30"
-  },
-  {
     name: "React.js",
     category: "UI Component Library",
     icon: "react",
     bgColor: "bg-cyan-500/10",
     borderColor: "border-cyan-500/30"
-  },
-  {
-    name: "Next.js",
-    category: "Full-Stack App Framework",
-    icon: "next",
-    bgColor: "bg-black/60",
-    borderColor: "border-slate-700"
   },
   {
     name: "Node.js",

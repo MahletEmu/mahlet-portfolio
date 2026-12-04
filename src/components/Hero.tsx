@@ -9,9 +9,7 @@ const TECH_BADGES = [
   { name: "HTML", bg: "bg-orange-500/10", border: "border-orange-500/30", text: "text-orange-400" },
   { name: "CSS", bg: "bg-blue-500/10", border: "border-blue-500/30", text: "text-blue-400" },
   { name: "JavaScript", bg: "bg-amber-500/10", border: "border-amber-500/30", text: "text-amber-300" },
-  { name: "TypeScript", bg: "bg-blue-600/15", border: "border-blue-500/30", text: "text-blue-400" },
   { name: "React", bg: "bg-cyan-500/10", border: "border-cyan-500/30", text: "text-cyan-400" },
-  { name: "Next.js", bg: "bg-black/60", border: "border-slate-700", text: "text-white" },
   { name: "Node.js", bg: "bg-emerald-500/10", border: "border-emerald-500/30", text: "text-emerald-400" },
   { name: "Git", bg: "bg-orange-600/10", border: "border-orange-600/30", text: "text-orange-400" },
 ];
@@ -79,7 +77,7 @@ export default function Hero() {
               <p className="text-xs uppercase font-semibold tracking-widest text-slate-400 mb-3">
                 TECHNOLOGIES I WORK WITH
               </p>
-              <div className="grid grid-cols-4 gap-1.5 sm:gap-2.5 w-full">
+              <div className="grid grid-cols-3 sm:grid-cols-6 gap-1.5 sm:gap-2.5 w-full">
                 {TECH_BADGES.map((badge) => (
                   <span
                     key={badge.name}
