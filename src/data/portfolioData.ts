@@ -373,6 +373,27 @@ export const TECH_SKILLS: TechSkill[] = [
     borderColor: "border-emerald-500/30"
   },
   {
+    name: "Express.js",
+    category: "Backend Web Framework",
+    icon: "express",
+    bgColor: "bg-slate-500/15",
+    borderColor: "border-slate-500/30"
+  },
+  {
+    name: "MySQL",
+    category: "Relational Database",
+    icon: "mysql",
+    bgColor: "bg-sky-500/10",
+    borderColor: "border-sky-500/30"
+  },
+  {
+    name: "MongoDB",
+    category: "NoSQL Document Database",
+    icon: "mongodb",
+    bgColor: "bg-green-500/10",
+    borderColor: "border-green-500/30"
+  },
+  {
     name: "Git & GitHub",
     category: "Version Control & Collaboration",
     icon: "git",

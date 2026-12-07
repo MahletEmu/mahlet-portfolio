@@ -134,10 +134,14 @@ export default function Hero() {
                     <span className="text-amber-300">&quot;HTML&quot;</span>,{" "}
                     <span className="text-amber-300">&quot;CSS&quot;</span>,{" "}
                     <span className="text-amber-300">&quot;JS&quot;</span>,{" "}
-                    <span className="text-amber-300">&quot;React&quot;</span>],
+                    <span className="text-amber-300">&quot;React&quot;</span>,{" "}
+                    <span className="text-amber-300">&quot;Node.js&quot;</span>,{" "}
+                    <span className="text-amber-300">&quot;Express.js&quot;</span>,{" "}
+                    <span className="text-amber-300">&quot;MySQL&quot;</span>,{" "}
+                    <span className="text-amber-300">&quot;MongoDB&quot;</span>],
                   </div>
                   <div className="pl-3 sm:pl-4">
-                    <span className="text-slate-400">focus:</span> <span className="text-purple-300">&quot;Web Engineering&quot;</span>
+                    <span className="text-slate-400">focus:</span> <span className="text-purple-300">&quot;Full-Stack Developer&quot;</span>
                   </div>
                   <div>&#125;;</div>
                 </div>

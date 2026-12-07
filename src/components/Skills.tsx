@@ -62,6 +62,44 @@ export default function Skills() {
           </svg>
         );
 
+      case "express":
+        return (
+          <svg className="w-5 h-5 sm:w-7 sm:h-7" viewBox="0 0 24 24" fill="none">
+            <rect x="2" y="4" width="20" height="16" rx="4" fill="#1E293B" stroke="#94A3B8" strokeWidth="1.2" />
+            <text
+              x="12"
+              y="15.2"
+              textAnchor="middle"
+              fill="#F8FAFC"
+              fontSize="9.5"
+              fontWeight="700"
+              fontFamily="monospace"
+            >
+              ex
+            </text>
+          </svg>
+        );
+
+      case "mysql":
+        return (
+          <svg className="w-5 h-5 sm:w-7 sm:h-7" viewBox="0 0 24 24" fill="none">
+            <ellipse cx="12" cy="6.5" rx="7" ry="2.8" fill="#00758F" stroke="#38BDF8" strokeWidth="1.2" />
+            <path d="M5 6.5V12C5 13.55 8.13 14.8 12 14.8C15.87 14.8 19 13.55 19 12V6.5" fill="#00758F" fillOpacity="0.45" stroke="#38BDF8" strokeWidth="1.2" />
+            <path d="M5 12V17.5C5 19.05 8.13 20.3 12 20.3C15.87 20.3 19 19.05 19 17.5V12" fill="#00758F" fillOpacity="0.7" stroke="#F29111" strokeWidth="1.2" />
+          </svg>
+        );
+
+      case "mongodb":
+        return (
+          <svg className="w-5 h-5 sm:w-7 sm:h-7" viewBox="0 0 24 24" fill="none">
+            <path
+              d="M12.3 2.3C12.1 2 11.9 2 11.7 2.3C10.1 4.6 7.4 7.9 7.4 12.2C7.4 16 9.8 18.7 11.4 19.8L11.6 21.8H12.4L12.6 19.8C14.2 18.7 16.6 16 16.6 12.2C16.6 7.9 13.9 4.6 12.3 2.3Z"
+              fill="#47A248"
+            />
+            <path d="M12 4.5V19.6" stroke="#B8E6B9" strokeWidth="1.1" strokeLinecap="round" />
+          </svg>
+        );
+
       case "git":
         return (
           <svg className="w-5 h-5 sm:w-7 sm:h-7" viewBox="0 0 24 24" fill="#F05032">
@@ -97,7 +135,7 @@ export default function Skills() {
           </p>
         </div>
 
-        {/* Clean 6-Card Grid: 2 columns on mobile (3 balanced rows) and 3 columns on desktop (2 balanced rows) */}
+        {/* Clean 9-Card Grid: 2 columns on mobile and 3 columns on desktop (3 balanced rows of 3) */}
         <div className="grid grid-cols-2 lg:grid-cols-3 gap-2.5 sm:gap-4 lg:gap-6 w-full">
           {TECH_SKILLS.map((skill) => (
             <div
