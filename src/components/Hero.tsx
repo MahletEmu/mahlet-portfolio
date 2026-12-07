@@ -5,15 +5,6 @@ import Image from "next/image";
 import { Download, ArrowUpRight, Terminal } from "lucide-react";
 import { PERSONAL_INFO } from "@/data/portfolioData";
 
-const TECH_BADGES = [
-  { name: "HTML", bg: "bg-orange-500/10", border: "border-orange-500/30", text: "text-orange-400" },
-  { name: "CSS", bg: "bg-blue-500/10", border: "border-blue-500/30", text: "text-blue-400" },
-  { name: "JavaScript", bg: "bg-amber-500/10", border: "border-amber-500/30", text: "text-amber-300" },
-  { name: "React", bg: "bg-cyan-500/10", border: "border-cyan-500/30", text: "text-cyan-400" },
-  { name: "Node.js", bg: "bg-emerald-500/10", border: "border-emerald-500/30", text: "text-emerald-400" },
-  { name: "Git", bg: "bg-orange-600/10", border: "border-orange-600/30", text: "text-orange-400" },
-];
-
 export default function Hero() {
   return (
     <section
@@ -72,23 +63,6 @@ export default function Hero() {
               </a>
             </div>
 
-            {/* TECHNOLOGIES I WORK WITH strip */}
-            <div className="pt-8 w-full border-t border-surface-border/50">
-              <p className="text-xs uppercase font-semibold tracking-widest text-slate-400 mb-3">
-                TECHNOLOGIES I WORK WITH
-              </p>
-              <div className="grid grid-cols-3 sm:grid-cols-6 gap-1.5 sm:gap-2.5 w-full">
-                {TECH_BADGES.map((badge) => (
-                  <span
-                    key={badge.name}
-                    className={`inline-flex items-center justify-center px-1 sm:px-3 py-2 rounded-lg text-[10px] sm:text-xs font-semibold border text-center truncate ${badge.bg} ${badge.border} ${badge.text}`}
-                  >
-                    {badge.name}
-                  </span>
-                ))}
-              </div>
-            </div>
-
           </div>
 
           {/* Right Column: Purple Circle Halo + Portrait + Floating Code Card */}
@@ -134,9 +108,9 @@ export default function Hero() {
                     <span className="text-amber-300">&quot;HTML&quot;</span>,{" "}
                     <span className="text-amber-300">&quot;CSS&quot;</span>,{" "}
                     <span className="text-amber-300">&quot;JS&quot;</span>,{" "}
+                    <span className="text-amber-300">&quot;TypeScript&quot;</span>,{" "}
                     <span className="text-amber-300">&quot;React&quot;</span>,{" "}
                     <span className="text-amber-300">&quot;Node.js&quot;</span>,{" "}
-                    <span className="text-amber-300">&quot;Express.js&quot;</span>,{" "}
                     <span className="text-amber-300">&quot;MySQL&quot;</span>,{" "}
                     <span className="text-amber-300">&quot;MongoDB&quot;</span>],
                   </div>

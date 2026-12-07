@@ -41,6 +41,17 @@ export default function Skills() {
           </svg>
         );
 
+      case "ts":
+        return (
+          <svg className="w-5 h-5 sm:w-7 sm:h-7 rounded" viewBox="0 0 24 24" fill="none">
+            <rect width="24" height="24" rx="4" fill="#3178C6" />
+            <path
+              d="M5.5 10.2H12.5V12H9.9V18.5H8.1V12H5.5V10.2ZM13.8 17.1C14.3 17.6 15.1 18 16.1 18C17.5 18 18.4 17.2 18.4 15.9C18.4 14.6 17.6 14.1 16.4 13.6L16 13.4C15.2 13.1 14.8 12.8 14.8 12.2C14.8 11.7 15.2 11.3 15.9 11.3C16.5 11.3 17 11.6 17.4 12.1L18.4 11.2C17.7 10.3 16.9 9.9 15.9 9.9C14.5 9.9 13.4 10.8 13.4 12.2C13.4 13.4 14.2 14.1 15.4 14.6L15.8 14.8C16.6 15.1 17 15.5 17 16.1C17 16.7 16.5 17.1 15.8 17.1C15.1 17.1 14.6 16.7 14.2 16.1L13.8 17.1Z"
+              fill="#FFFFFF"
+            />
+          </svg>
+        );
+
       case "react":
         return (
           <svg className="w-5 h-5 sm:w-7 sm:h-7" viewBox="-11.5 -10.23174 23 20.46348" fill="none">
@@ -59,24 +70,6 @@ export default function Skills() {
             <path d="M12 2L3.5 6.9V16.8L12 21.7L20.5 16.8V6.9L12 2Z" fill="#339933" />
             <path d="M12 4.5L18.5 8.2V15.7L12 19.4L5.5 15.7V8.2L12 4.5Z" fill="#215732" />
             <path d="M12 6.8L16.2 9.2V14.1L12 16.5L7.8 14.1V9.2L12 6.8Z" fill="#5FA04E" />
-          </svg>
-        );
-
-      case "express":
-        return (
-          <svg className="w-5 h-5 sm:w-7 sm:h-7" viewBox="0 0 24 24" fill="none">
-            <rect x="2" y="4" width="20" height="16" rx="4" fill="#1E293B" stroke="#94A3B8" strokeWidth="1.2" />
-            <text
-              x="12"
-              y="15.2"
-              textAnchor="middle"
-              fill="#F8FAFC"
-              fontSize="9.5"
-              fontWeight="700"
-              fontFamily="monospace"
-            >
-              ex
-            </text>
           </svg>
         );
 

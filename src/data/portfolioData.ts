@@ -359,6 +359,13 @@ export const TECH_SKILLS: TechSkill[] = [
     borderColor: "border-amber-500/30"
   },
   {
+    name: "TypeScript",
+    category: "Type-Safe Development",
+    icon: "ts",
+    bgColor: "bg-blue-600/15",
+    borderColor: "border-blue-500/30"
+  },
+  {
     name: "React.js",
     category: "UI Component Library",
     icon: "react",
@@ -371,13 +378,6 @@ export const TECH_SKILLS: TechSkill[] = [
     icon: "node",
     bgColor: "bg-emerald-500/10",
     borderColor: "border-emerald-500/30"
-  },
-  {
-    name: "Express.js",
-    category: "Backend Web Framework",
-    icon: "express",
-    bgColor: "bg-slate-500/15",
-    borderColor: "border-slate-500/30"
   },
   {
     name: "MySQL",
