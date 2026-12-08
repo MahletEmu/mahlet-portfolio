@@ -2,7 +2,7 @@
 
 > Personal portfolio showcasing full-stack web applications, AI integrations, and verified SheCodes frontend credentials.
 
-**Live Website:** [https://mahlet-portfolio.vercel.app](https://mahlet-portfolio.vercel.app)
+**Live Website:** [https://mahlet-nigussie-portfolio.vercel.app/](https://mahlet-nigussie-portfolio.vercel.app/)
 
 ---
 
@@ -34,12 +34,12 @@ This portfolio is engineered using modern frontend and full-stack development pr
 
 | # | Project | Category | Tech Stack | Live Demo |
 |---|---------|----------|------------|-----------|
-| 01 | **InterConnect** | Full-Stack | Next.js 14, Supabase Auth/PostgreSQL, RLS | [Live Demo ↗](https://inter-connect-gamma.vercel.app/) |
-| 02 | **Cognita** | Full-Stack | Next.js 16, Google Gemini API, Supabase SSR, MongoDB | [Live Demo ↗](https://cognita-ai-study.vercel.app/) |
-| 03 | **Everlight Homes** | Full-Stack | Next.js 16, MongoDB, Mongoose, Cloudinary, Jose JWT | [Live Demo ↗](https://everlight-homes-seven.vercel.app/) |
-| 04 | **WeatherApp** | Frontend | JavaScript, Axios, SheCodes Weather API | [Live Demo ↗](https://my-weather-app-first.netlify.app/) |
-| 05 | **World Clock** | Frontend | JavaScript, Moment.js, Moment Timezone | [Live Demo ↗](https://my-first-world-clock-pro.netlify.app/) |
-| 06 | **Poem Generator** | Frontend | JavaScript, SheCodes AI API, TypewriterJS, Axios | [Live Demo ↗](https://ethiopian-poem-generator.netlify.app/) |
+| 01 | **WeatherApp** | Frontend | HTML5, CSS3, JavaScript, Axios, SheCodes Weather API | [Live Demo ↗](https://my-weather-app-first.netlify.app/) |
+| 02 | **World Clock** | Frontend | HTML5, CSS3, JavaScript, Moment.js, Moment Timezone | [Live Demo ↗](https://my-first-world-clock-pro.netlify.app/) |
+| 03 | **Poem Generator** | Frontend | HTML5, CSS3, JavaScript, Axios, SheCodes AI API, TypewriterJS | [Live Demo ↗](https://ethiopian-poem-generator.netlify.app/) |
+| 04 | **InterConnect** | Full-Stack | Next.js 14, Supabase Auth/PostgreSQL, RLS | [Live Demo ↗](https://inter-connect-gamma.vercel.app/) |
+| 05 | **Habesha Tailor Book** | Full-Stack | React.js, JavaScript, Node.js, Express.js, MySQL, CSS3 | [Live Demo ↗](https://habesha-tailor-book.vercel.app/) |
+| 06 | **Everlight Homes** | Full-Stack | Next.js 16, MongoDB, Mongoose, Cloudinary, Jose JWT | [Live Demo ↗](https://everlight-homes-seven.vercel.app/) |
 
 ---
 
