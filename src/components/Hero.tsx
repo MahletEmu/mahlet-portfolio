@@ -115,7 +115,7 @@ export default function Hero() {
                     <span className="text-amber-300">&quot;MongoDB&quot;</span>],
                   </div>
                   <div className="pl-3 sm:pl-4">
-                    <span className="text-slate-400">focus:</span> <span className="text-purple-300">&quot;Full-Stack Developer&quot;</span>
+                    <span className="text-slate-400">focus:</span> <span className="text-purple-300">&quot;Full-Stack Development&quot;</span>
                   </div>
                   <div>&#125;;</div>
                 </div>
