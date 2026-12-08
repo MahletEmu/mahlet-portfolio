@@ -89,7 +89,7 @@ export const PROJECTS: Project[] = [
     image: "/images/weather-app.jpg",
     techStack: ["HTML5", "CSS3", "JavaScript", "Axios", "SheCodes Weather API"],
     featured: false,
-    githubUrl: "https://github.com/MahletEmu",
+    githubUrl: "https://github.com/MahletEmu/weatherApp",
     liveUrl: "https://my-weather-app-first.netlify.app/",
     certificateId: "cert-weather",
     caseStudy: {
@@ -130,7 +130,7 @@ export const PROJECTS: Project[] = [
     image: "/images/world-clock.png",
     techStack: ["HTML5", "CSS3", "JavaScript", "Moment.js", "Moment Timezone"],
     featured: false,
-    githubUrl: "https://github.com/MahletEmu",
+    githubUrl: "https://github.com/MahletEmu/world-clock",
     liveUrl: "https://my-first-world-clock-pro.netlify.app/",
     certificateId: "cert-world-clock",
     caseStudy: {
@@ -171,7 +171,7 @@ export const PROJECTS: Project[] = [
     image: "/images/poem-generator.png",
     techStack: ["HTML5", "CSS3", "JavaScript", "Axios", "SheCodes AI API", "TypewriterJS"],
     featured: false,
-    githubUrl: "https://github.com/MahletEmu",
+    githubUrl: "https://github.com/MahletEmu/poem-generator",
     liveUrl: "https://ethiopian-poem-generator.netlify.app/",
     certificateId: "cert-poem-generator",
     caseStudy: {
@@ -212,7 +212,7 @@ export const PROJECTS: Project[] = [
     image: "/images/interconnect.jpg",
     techStack: ["Next.js 14", "TypeScript", "Tailwind CSS", "Supabase", "PostgreSQL", "RLS", "Framer Motion"],
     featured: true,
-    githubUrl: "https://github.com/MahletEmu",
+    githubUrl: "https://github.com/MahletEmu/InterConnect",
     liveUrl: "https://inter-connect-gamma.vercel.app/",
     caseStudy: {
       overview:
@@ -243,45 +243,44 @@ export const PROJECTS: Project[] = [
     }
   },
   {
-    id: "cognita",
+    id: "habesha-tailor-book",
     number: "05",
-    title: "Cognita — AI Study Assistant",
+    title: "Habesha Tailor Book",
     category: "Full Stack",
-    badge: "AI Workflow Engine",
-    tagline: "Context-aware AI study companion with automated quiz generation and material synthesis.",
+    badge: "Tailor Shop System",
+    tagline: "Amharic tailor shop order, measurement, and monthly finance system for Habesha traditional clothing.",
     shortDescription:
-      "An intelligent study assistant leveraging the Google Gemini API to analyze study materials, generate interactive quizzes, and structure personalized study planners.",
-    image: "/images/cognita.png",
-    techStack: ["Next.js 16", "TypeScript", "Google Gemini API", "Supabase SSR", "MongoDB", "Tailwind CSS", "unpdf"],
+      "A full-stack tailor shop management app built for Ethiopian Habesha tailoring workshops with Amharic UI, Ethiopian calendar dates, garment measurements, and monthly profit tracking.",
+    image: "/images/habesha-tailor-book.jpg",
+    techStack: ["React.js", "JavaScript", "Node.js", "Express.js", "MySQL", "CSS3"],
     featured: true,
-    githubUrl: "https://github.com/MahletEmu",
-    liveUrl: "https://cognita-ai-study.vercel.app/",
+    githubUrl: "https://github.com/MahletEmu/habesha-tailor-book",
+    liveUrl: "https://habesha-tailor-book.vercel.app/",
     caseStudy: {
       overview:
-        "Cognita explores modern generative AI capabilities tailored directly to academic workflows. It extracts context from course notes and PDF textbooks, enabling contextual Q&A, automatic quiz generation with instant feedback, and structured revision scheduling.",
+        "Habesha Tailor Book is a full-stack web application built for Ethiopian Habesha clothing tailoring workshops to replace paper notebooks with organized digital order, measurement, and finance tracking.",
       problem:
-        "Students often face cognitive overload when reviewing dense course materials and lack interactive ways to test their understanding before examinations.",
+        "Traditional tailoring workshops often rely on paper order books, making it hard to search customer measurements, track urgent delivery dates, or calculate monthly profit accurately.",
       solution:
-        "Built a modern full-stack web application with Next.js 16 and Google Gemini API integration, featuring asynchronous document text extraction, interactive study chat with pre-engineered prompt pills, and an automated assessment engine.",
+        "Built a full-stack React, Node.js/Express, and MySQL web app localized in Amharic with an Ethiopian Calendar date picker, body measurement dropdowns, Tibeb design photo uploads, and monthly net profit reports.",
       coreFeatures: [
-        "Document ingestion and text parsing using unpdf for PDF lecture slides and textbooks",
-        "Interactive AI study chat interface with dynamic topic prompt pills",
-        "Automated quiz generator producing multiple-choice assessments with instant scoring",
-        "Personalized study planner with task deadlines and completion status tracking",
-        "Supabase SSR authentication combined with MongoDB document persistence",
-        "Bilingual language context support (English & Amharic)"
+        "100% Amharic interface with Ethiopian Calendar due-date selection and monthly reporting",
+        "Returning customer auto-fill by phone number when creating a new order",
+        "Custom measurement selectors (20 cm to 120 cm) for Habesha Kemis and Men's Suit",
+        "Tibeb design photo upload and preview for each tailoring order",
+        "Order directory with search, status filtering, editing, and full-payment check before delivery",
+        "Monthly finance dashboard tracking collected income, staff payroll, and net profit or loss"
       ],
       technicalArchitecture: [
-        "Next.js 16 App Router with server-side Gemini API interaction ensuring secure API key isolation",
-        "Document-to-text pipeline extracting relevant contextual sections for LLM prompting",
-        "Hybrid database persistence utilizing Supabase SSR Auth and MongoDB collections"
+        "React frontend connected to a Node.js and Express REST backend with Multer image uploads",
+        "MySQL database storing shop owners, customers, orders, measurements, and monthly payroll records"
       ],
       keyDecisions: [
-        "Encapsulated Gemini API calls in server-side API routes to prevent client token leakage",
-        "Implemented structured JSON prompt schemas to ensure consistent quiz parsing and scoring"
+        "Added an Ethiopian Calendar converter and picker so tailors can enter delivery dates naturally",
+        "Enforced full-payment validation in the backend before an order can be marked as delivered"
       ],
       outcomes:
-        "Created an end-to-end AI study workflow application demonstrating real integration of generative models, file processing, and stateful user dashboards."
+        "Delivered a complete, practical full-stack application connecting React, Express, and MySQL to solve a real local workflow."
     }
   },
   {
@@ -296,7 +295,7 @@ export const PROJECTS: Project[] = [
     image: "/images/house-rental.jpg",
     techStack: ["Next.js 16", "TypeScript", "MongoDB", "Mongoose", "Cloudinary", "Jose JWT", "Bcryptjs", "Zod", "TSX"],
     featured: true,
-    githubUrl: "https://github.com/MahletEmu",
+    githubUrl: "https://github.com/MahletEmu/Everlight-homes",
     liveUrl: "https://everlight-homes-seven.vercel.app/",
     caseStudy: {
       overview:

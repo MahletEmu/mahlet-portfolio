@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     "Frontend Developer",
     "Ethiopia",
     "InterConnect",
-    "Cognita",
+    "Habesha Tailor Book",
     "React",
     "Next.js",
     "TypeScript"
